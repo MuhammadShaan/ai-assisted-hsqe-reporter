@@ -1,0 +1,14 @@
+
+Key Findings:
+
+1. Fatal injuries made up the majority of incidents in the dataset.
+
+2. Falls, struck-by incidents, and caught-in-between accidents were among the leading causes of workplace injuries.
+
+3. The head and fingers were the most frequently injured body parts.
+
+4. Human misjudgement, removed safety devices, and poor material handling were major contributing factors.
+
+5. Incident volumes increased noticeably between 2015 and 2017.
+
+6. Fatal injuries were more strongly associated with falls from elevation and struck-by events.

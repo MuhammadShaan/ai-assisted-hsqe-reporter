@@ -1,0 +1,29 @@
+ Here's a structured approach based on findings:
+
+### 1. Data Cleaning Suggestions
+- **Handling Missing Values**:
+  - Identify and address any missing values in key columns (e.g., incident type, contributing factors). You might classify them as 'unknown' or use statistical methods to fill gaps based on similar incidents.
+
+- **Standardizing Categories**:
+  - Standardize incident types and causes to avoid duplicates (e.g., "fall" vs. "FALL", "struck by" vs. "Struck-By"). Use a consistent naming convention.
+
+- **Identifying Outliers**:
+  - Check for outliers in numerical data (e.g., injury numbers, age) that may skew results and decide how to handle these (e.g., removing or investigating).
+
+- **Date Formatting**:
+  - Ensure all date fields are in a consistent format for time-series analysis. Convert to a suitable datetime format for easy manipulation.
+
+- **Text Cleaning**:
+  - If there are textual descriptions of incidents, remove any unnecessary characters, apply normalization (lowercasing), and potentially tokenize for further textual analysis.
+
+- **Data Type Adjustment**:
+  - Verify and adjust data types for each column to ensure they're appropriate (e.g., categorical, numerical).
+
+### 2. Additional EDA Insights to Investigate
+- **Trends Over Time**:
+  - Analyze the monthly breakdown of incidents over the years to identify any seasonal trends or spikes within certain months or quarters.
+...
+5. **Encourage a Safety Culture**:
+   - Foster a workplace environment that prioritizes safety, where employees are encouraged to voice concerns, report unsafe conditions, and participate in safety committees.
+
+Implementing the above suggestions and recommendations can significantly improve workplace safety and mitigate risks effectively. 
